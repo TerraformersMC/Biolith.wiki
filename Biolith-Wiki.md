@@ -7,7 +7,6 @@
   * Replace an Overworld, Nether, or End biome entirely or in part.
   * Add a sub-biome to an Overworld, Nether, End, or modded biome.
     * (End biome placement uses custom noise and is only available in 1.20+.)
-
   * Register custom surface rules.
   * Override vanilla surfaces using custom surface builders.
 
