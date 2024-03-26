@@ -1,5 +1,6 @@
 # Biolith
 ## Capabilities
+
 * Capabilities
   * Place an Overworld, Nether, or End biome at a specified noise point.
   * Remove a vanilla/datapack Overworld, Nether, or End biome from all noise points.
@@ -18,6 +19,7 @@
   * Can place biomes in Modern Beta worlds since 1.2.0-beta.1.
 
 ## Configuration
+
 * [Global Configuration]()
 
 * [Biome Placement]()
@@ -30,6 +32,7 @@
   * [Add surface builders]()
 
 ## Examples
+
 For examples of Biolith usage, see the following mods:
 * [Biolith Examples](https://github.com/gniftygnome/biolith-examples) - Basic examples of most API features, including data API
 * [Terrestria](https://github.com/TerraformersMC/Terrestria) - Large mod using most features of the code API
