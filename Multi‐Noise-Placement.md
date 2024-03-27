@@ -4,6 +4,8 @@ Adding a biome by noise requires the **dimension key** to add it to, the **biome
 
 ### code example
 
+Methods:  addOverworld, addNether, addEnd
+
 ```java
 BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
         new MultiNoiseUtil.NoiseHypercube(
@@ -41,6 +43,8 @@ BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
 ## Remove Biomes
 
 To remove a multi-noise biome, specify the **dimension key** to remove it from and the **biome key** of the biome to remove.  Multiple removals can be specified in the `removals` list.
+
+Methods:  removeOverworld, removeNether, removeEnd
 
 ### code example
 
