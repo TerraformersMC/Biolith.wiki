@@ -41,7 +41,7 @@ BiomePlacement.addSubOverworld(
 
 * Multiple sub-biomes can be specified in the `sub_biomes` list.
 * See also: [sub-biome matcher](./Sub‐Biome-Matcher)
-&nbsp;
+<br />
 
 * Adding Old Growth Pine Taiga as a sub-biome in the noise-based center of the Desert biome.
 ```json
@@ -57,6 +57,51 @@ BiomePlacement.addSubOverworld(
             "target": "center",
             "type": "ratio",
             "max": 0.2
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+* Adding our End midlands biome adjacent to its matching highlands biome.
+```json
+{
+  "sub_biomes": [
+    {
+      "dimension": "minecraft:the_end",
+      "target": "minecraft:end_midlands",
+      "biome": "mymod:my_midlands",
+      "matcher": {
+        "criteria": [
+          {
+            "target": "alternate",
+            "type": "biome",
+            "biome": "mymod:my_highlands",
+            "secondary": "minecraft:end_highlands"
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+* Adding a forest clearing sub-biome to a forest, based on PV noise.
+```json
+{
+  "sub_biomes": [
+    {
+      "dimension": "minecraft:overworld",
+      "target": "mymod:forest",
+      "biome": "mymod:forest_clearing",
+      "matcher": {
+        "criteria": [
+          {
+            "target": "peaks_valleys",
+            "type": "distance",
+            "min": 0.05
           }
         ]
       }
