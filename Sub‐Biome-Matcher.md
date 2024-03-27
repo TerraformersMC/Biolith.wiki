@@ -11,3 +11,7 @@ The primary distinction between criteria is the criterion type.  Depending on th
 | biome | alternate | Evaluates whether replacement noise of specified target biome would select specified replacement biome. |
 | biome | neighbor | Checks whether the specified biome is the closest by noise (after the selected biome). |
 | biome | original | Checks whether the specified biome was the original biome before replacement. |
+| distance | continentalness, depth, erosion, humidity, peaks_valleys, temperature, weirdness | Checks whether distance from parameter point center to selected noise is within provided min and max parameters.  Varies immensely from biome to biome. |
+| ratio | center | Checks how close the center of the biome's noise is, expressed in quasi-noise distance from the center. |
+| ratio | edge | Checks how close the edge of the biome is, with the center of the biome's noise at 0.0 and the edge at roughly 1.0. |
+| value | continentalness, depth, erosion, humidity, peaks_valleys, temperature, weirdness | Checks whether selected noise value is within provided min and max parameters.  Most noise values are roughly from -2.0 to 2.0. |
