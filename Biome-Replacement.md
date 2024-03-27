@@ -4,7 +4,7 @@ Replacements require the relevant **dimension key**, the **biome key** of the ta
 
 ### in code
 
-Methods: replaceOverworld, replaceNether, replaceEnd
+Methods: `replaceOverworld`, `replaceNether`, `replaceEnd`
 
 ```java
 BiomePlacement.replaceOverworld(BiomeKeys.PLAINS, BiomeKeys.WARPED_FOREST, 0.5d);
