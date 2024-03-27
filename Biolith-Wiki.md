@@ -19,7 +19,7 @@
 
 ## Configuration
 
-* [Global Configuration]()
+* [Global Configuration](./Global-Configuration)
 
 * [Biome Placement]()
   * [Add or remove multi-noise biomes]()
