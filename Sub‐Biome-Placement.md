@@ -8,10 +8,19 @@ Adding a sub-biome requires the relevant **dimension key**, the **biome key** of
 * See also: [sub-biome matcher](./Sub‐Biome-Matcher)
 
 ```java
+// Adding Old Growth Pine Taiga as a sub-biome in the noise-based center of the Desert biome.
 BiomePlacement.addSubOverworld(
         BiomeKeys.DESERT,
         BiomeKeys.OLD_GROWTH_PINE_TAIGA,
         SubBiomeMatcher.of(SubBiomeMatcher.NEAR_INTERIOR));
+
+// Adding our End midlands biome adjacent to its matching highlands biome.
+BiomePlacement.addSubEnd(BiomeKeys.END_MIDLANDS, midlands,
+        SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofAlternate(
+                SubBiomeMatcher.CriterionTargets.ALTERNATE,
+                highlands,
+                BiomeKeys.END_HIGHLANDS,
+                false)));
 ```
 
 ## as data
