@@ -1,6 +1,6 @@
 ## Replace Biomes
 
-Replacements require the relevant **dimension key**, the **biome key** of the target biome to replace, the **biome key** of the biome to replace it with, and optionally the proportion of replacement (between 0.0 and 1.0; defaults to 1.0).
+Replacements require the relevant **dimension key**, the **biome key** of the target biome to replace, the **biome key** of the biome to replace it with, and optionally the **proportion** of replacement (between 0.0 and 1.0; defaults to 1.0).
 
 ### in code
 
