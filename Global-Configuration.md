@@ -12,11 +12,11 @@ The global configuration is stored in the minecraft config directory as `biolith
 
 ## Default Configuration
 
-`
+```
 {
   "enable_commands": true,
   "overworld_replacement_scale": 4,
   "nether_replacement_scale": 2,
   "end_replacement_scale": 1
 }
-`
+```
