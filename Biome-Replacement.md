@@ -2,7 +2,7 @@
 
 Replacements require the relevant **dimension key**, the **biome key** of the target biome to replace, the **biome key** of the biome to replace it with, and optionally the proportion of replacement (between 0.0 and 1.0; defaults to 1.0).
 
-# in code
+### in code
 
 Methods: replaceOverworld, replaceNether, replaceEnd
 
@@ -12,7 +12,7 @@ BiomePlacement.replaceNether(BiomeKeys.WARPED_FOREST, BiomeKeys.END_HIGHLANDS);
 BiomePlacement.replaceEnd(BiomeKeys.END_HIGHLANDS, BiomeKeys.PLAINS);
 ```
 
-# as data
+### as data
 
 Multiple replacements can be specified in the `replacements` list.
 
