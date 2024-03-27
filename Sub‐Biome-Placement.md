@@ -41,8 +41,7 @@ BiomePlacement.addSubOverworld(
 
 * Multiple sub-biomes can be specified in the `sub_biomes` list.
 * See also: [sub-biome matcher](./Sub‐Biome-Matcher)
-
-
+<br />
 * Adding Old Growth Pine Taiga as a sub-biome in the noise-based center of the Desert biome.
 ```json
 {
