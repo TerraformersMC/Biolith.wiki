@@ -4,8 +4,8 @@ Adding a sub-biome requires the relevant **dimension key**, the **biome key** of
 
 ## in code
 
-Methods: `addSubOverworld`, `addSubNether`, `addSubEnd`
-See also: [sub-biome matcher](./Sub‐Biome-Matcher)
+* Methods: `addSubOverworld`, `addSubNether`, `addSubEnd`
+* See also: [sub-biome matcher](./Sub‐Biome-Matcher)
 
 ```java
 BiomePlacement.addSubOverworld(BiomeKeys.DESERT, BiomeKeys.OLD_GROWTH_PINE_TAIGA, SubBiomeMatcher.of(SubBiomeMatcher.NEAR_INTERIOR));
@@ -13,8 +13,8 @@ BiomePlacement.addSubOverworld(BiomeKeys.DESERT, BiomeKeys.OLD_GROWTH_PINE_TAIGA
 
 ## as data
 
-Multiple sub-biomes can be specified in the `sub_biomes` list.
-See also: [sub-biome matcher](./Sub‐Biome-Matcher)
+* Multiple sub-biomes can be specified in the `sub_biomes` list.
+* See also: [sub-biome matcher](./Sub‐Biome-Matcher)
 
 ```json
 {
