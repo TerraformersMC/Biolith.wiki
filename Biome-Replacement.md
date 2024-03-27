@@ -17,6 +17,7 @@ BiomePlacement.replaceEnd(BiomeKeys.END_HIGHLANDS, BiomeKeys.PLAINS);
 Multiple replacements can be specified in the `replacements` list.
 
 ```json
+{
   "replacements": [
     {
       "dimension": "minecraft:overworld",
@@ -35,4 +36,5 @@ Multiple replacements can be specified in the `replacements` list.
       "biome": "minecraft:plains"
     }
   ]
+}
 ```
