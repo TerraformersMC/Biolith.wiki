@@ -2,6 +2,22 @@
 
 Adding a biome by noise requires the **dimension key** to add it to, the **biome key** of the biome to add, and a **noise hypercube** describing where the biome will be added.  Multiple additions can be specified in the `additions` list.
 
+### code example
+
+```java
+BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
+        new MultiNoiseUtil.NoiseHypercube(
+                MultiNoiseUtil.ParameterRange.of(-1.0f, -0.15f),
+                MultiNoiseUtil.ParameterRange.of(-1.0f, -0.35f),
+                MultiNoiseUtil.ParameterRange.of(0.3f, 1.0f),
+                MultiNoiseUtil.ParameterRange.of(-0.375f, 0.05f),
+                MultiNoiseUtil.ParameterRange.of(0.0f),
+                MultiNoiseUtil.ParameterRange.of(0.0f, 1.0f),
+                0L));
+```
+
+### data example
+
 ```json
 {
   "additions": [
@@ -25,6 +41,12 @@ Adding a biome by noise requires the **dimension key** to add it to, the **biome
 ## Remove Biomes
 
 To remove a multi-noise biome, specify the **dimension key** to remove it from and the **biome key** of the biome to remove.  Multiple removals can be specified in the `removals` list.
+
+### code example
+
+BiomePlacement.removeOverworld(BiomeKeys.CHERRY_GROVE);
+
+### data example
 
 ```json
 {
