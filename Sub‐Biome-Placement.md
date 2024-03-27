@@ -12,7 +12,10 @@ Adding a sub-biome requires the relevant **dimension key**, the **biome key** of
 BiomePlacement.addSubOverworld(
         BiomeKeys.DESERT,
         BiomeKeys.OLD_GROWTH_PINE_TAIGA,
-        SubBiomeMatcher.of(SubBiomeMatcher.NEAR_INTERIOR));
+        SubBiomeMatcher.of(Criterion.ofMax(
+                CriterionTargets.CENTER,
+                CriterionTypes.RATIO,
+                0.2f)));
 
 // Adding our End midlands biome adjacent to its matching highlands biome.
 BiomePlacement.addSubEnd(BiomeKeys.END_MIDLANDS, midlands,
