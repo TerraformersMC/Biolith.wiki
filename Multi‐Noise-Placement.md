@@ -44,7 +44,9 @@ To remove a multi-noise biome, specify the **dimension key** to remove it from a
 
 ### code example
 
+```java
 BiomePlacement.removeOverworld(BiomeKeys.CHERRY_GROVE);
+```
 
 ### data example
 
