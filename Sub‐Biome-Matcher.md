@@ -32,14 +32,14 @@ The primary distinction between criteria is the criterion type.  Depending on th
 SubBiomeMatcher.of(Criterion.ofMax(
         CriterionTargets.CENTER,
         CriterionTypes.RATIO,
-        0.2f)))
+        0.2f));
 
 // A matcher for lining up a modded midlands biome with its associated modded highlands biome.
 SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofAlternate(
         SubBiomeMatcher.CriterionTargets.ALTERNATE,
         highlands,
         BiomeKeys.END_HIGHLANDS,
-        false)));
+        false));
 
 // A matcher for using the peaks and valleys noise to add clearings to a forest.
 SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofMin(
