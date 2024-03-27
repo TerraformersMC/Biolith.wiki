@@ -6,7 +6,10 @@ The namespace of the rules owner **must** match the namespace of the biome(s) to
 
 If more than one material rule with the same owner identifier is supplied, rules with identical owner id will be sequenced together by Biolith prior to injection.
 
-Material rules specified in JSON datapacks **must** parse correctly using Mojang's material rule CODEC, or they may be silently discarded.
+Material rules specified in JSON datapacks **must** parse correctly using Mojang's material rule CODEC, or they may be silently discarded.  For more information about writing material rules in JSON, see these sites:
+
+* [The Minecraft Wiki](https://minecraft.wiki/w/Surface_rule)
+* [TheForsakenFurby's Surface Rule Guide](https://github.com/TheForsakenFurby/Surface-Rules-Guide-Minecraft-JE-1.18/blob/main/Guide.md)
 
 ### in code
 
