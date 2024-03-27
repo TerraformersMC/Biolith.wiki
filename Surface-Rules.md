@@ -2,7 +2,7 @@
 
 Each material rule to be added requires the **dimension key** of the target dimension, an **identifier** to specify the rules owner, and one or more **material rules**.
 
-The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is installed, the material rules may not be applied.  Overriding the material rules of vanilla biomes is also not allowed by TerraBlender.
+The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is present, the material rules may not be applied.  Overriding the material rules of vanilla biomes is also not allowed by TerraBlender.
 
 If more than one material rule with the same owner identifier is supplied, rules with identical owner id will be sequenced together by Biolith prior to injection.
 
