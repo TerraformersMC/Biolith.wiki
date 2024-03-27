@@ -6,8 +6,7 @@ The primary distinction between criteria is the criterion type.  Depending on th
 
 ## Criterion Types
 
-| ----- | ----- | ----- |
-| *type* | *target* | *description* |
+| **type** | **target** | **description** |
 | ----- | ----- | ----- |
 | biome | alternate | Evaluates whether replacement noise of specified target biome would select specified replacement biome. |
 | biome | neighbor | Checks whether the specified biome is the closest by noise (after the selected biome). |
