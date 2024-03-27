@@ -34,6 +34,7 @@
 
 For examples of Biolith usage, see the following mods:
 * [Biolith Examples](https://github.com/gniftygnome/biolith-examples) - Basic examples of most API features, including data API
+  * The latest datapack example can be [downloaded here](https://github.com/gniftygnome/biolith-examples/releases/latest)
 * [Terrestria](https://github.com/TerraformersMC/Terrestria) - Large mod using most features of the code API
 * [Desolation](https://github.com/gniftygnome/desolation) - Example of biome placement including sub-biome
 * [Promenade](https://github.com/DawnTeamMC/Promenade) - Another example including End biomes
