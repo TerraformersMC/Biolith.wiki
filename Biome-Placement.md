@@ -42,7 +42,8 @@ The JSON file's top level contains lists of the four types of biome placement; s
     {
       "dimension": "minecraft:overworld",
       "target": "minecraft:plains",
-      "biome": "minecraft:warped_forest"
+      "biome": "minecraft:warped_forest",
+      "proportion": 0.5
     },
     {
       "dimension": "minecraft:the_nether",
