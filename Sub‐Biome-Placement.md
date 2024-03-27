@@ -18,12 +18,23 @@ BiomePlacement.addSubOverworld(
                 0.2f)));
 
 // Adding our End midlands biome adjacent to its matching highlands biome.
-BiomePlacement.addSubEnd(BiomeKeys.END_MIDLANDS, midlands,
+BiomePlacement.addSubEnd(
+        BiomeKeys.END_MIDLANDS,
+        midlands,
         SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofAlternate(
                 SubBiomeMatcher.CriterionTargets.ALTERNATE,
                 highlands,
                 BiomeKeys.END_HIGHLANDS,
                 false)));
+
+// Adding a forest clearing sub-biome to a forest, based on PV noise.
+BiomePlacement.addSubOverworld(
+        myforest,
+        myclearing,
+        SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofMin(
+                SubBiomeMatcher.CriterionTargets.PEAKS_VALLEYS,
+                SubBiomeMatcher.CriterionTypes.DISTANCE,
+                0.05d)));
 ```
 
 ## as data
@@ -31,6 +42,8 @@ BiomePlacement.addSubEnd(BiomeKeys.END_MIDLANDS, midlands,
 * Multiple sub-biomes can be specified in the `sub_biomes` list.
 * See also: [sub-biome matcher](./Sub‐Biome-Matcher)
 
+
+* Adding Old Growth Pine Taiga as a sub-biome in the noise-based center of the Desert biome.
 ```json
 {
   "sub_biomes": [
