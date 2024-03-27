@@ -19,6 +19,7 @@ The primary distinction between criteria is the criterion type.  Depending on th
 ### in code
 
 * Criterion factories by type:
+
 | **type** | **factories** |
 | ----- | ----- |
 | biome | `ofBiome`, `ofAlternate` |
