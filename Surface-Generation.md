@@ -6,8 +6,8 @@ The JSON file's top level contains a list of surface rules; see [Example](#examp
 
 ## API methods
 
-* [Surface rules]() can be added to any dimension with Biolith generation.
-* [Surface builders]() can be added to worlds using the standard chunk generator.
+* [Surface rules](./Surface-Rules) can be added to any dimension with Biolith generation.
+* [Surface builders](./Surface-Builders) can be added to worlds using the standard chunk generator.
 
 ## Example
 
