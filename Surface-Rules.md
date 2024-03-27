@@ -41,7 +41,7 @@ SurfaceGeneration.addOverworldSurfaceRules(
 
 ### as data
 
-* Multiple surface rules can be specified in the surface_rules list.
+* Multiple surface rules can be specified in the `surface_rules` list.
 
 ```json
 {
