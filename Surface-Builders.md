@@ -4,7 +4,7 @@ Biolith's surface builders can only be accessed via the code API, because the pu
 
 ### in code
 
-Extend `com.terraformersmc.biolith.api.surface.BiolithSurfaceBuilder` and implement either the `generate` or `generateLate` method (or both).  Register your surface builder class with biolith like this:
+Extend `com.terraformersmc.biolith.api.surface.BiolithSurfaceBuilder` and override either the `generate` or `generateLate` method (or both).  Register your surface builder class with biolith like this:
 
 * Methods: `addOverworldSurfaceRules`, `addNetherSurfaceRules`, `addEndSurfaceRules`
 
