@@ -8,7 +8,10 @@ Adding a sub-biome requires the relevant **dimension key**, the **biome key** of
 * See also: [sub-biome matcher](./Sub‐Biome-Matcher)
 
 ```java
-BiomePlacement.addSubOverworld(BiomeKeys.DESERT, BiomeKeys.OLD_GROWTH_PINE_TAIGA, SubBiomeMatcher.of(SubBiomeMatcher.NEAR_INTERIOR));
+BiomePlacement.addSubOverworld(
+        BiomeKeys.DESERT,
+        BiomeKeys.OLD_GROWTH_PINE_TAIGA
+        SubBiomeMatcher.of(SubBiomeMatcher.NEAR_INTERIOR));
 ```
 
 ## as data
