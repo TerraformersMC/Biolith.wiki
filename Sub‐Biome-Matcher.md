@@ -4,7 +4,7 @@ The purpose of sub-biome matchers is to specify the conditions under which a bio
 
 The primary distinction between criteria is the criterion type.  Depending on the type, different targets can be selected.
 
-## Criterion Types
+### Criterion Types
 
 | **type** | **target** | **description** |
 | ----- | ----- | ----- |
@@ -15,3 +15,37 @@ The primary distinction between criteria is the criterion type.  Depending on th
 | ratio | center | Checks how close the center of the biome's noise is, expressed in quasi-noise distance from the center. |
 | ratio | edge | Checks how close the edge of the biome is, with the center of the biome's noise at 0.0 and the edge at roughly 1.0. |
 | value | continentalness<br />depth<br />erosion<br />humidity<br />peaks_valleys<br />temperature<br />weirdness | Checks whether selected noise value is within provided min and max parameters.  Most noise values are roughly from -2.0 to 2.0. |
+
+### in code
+
+* Criterion factories by type:
+| **type** | **factories** |
+| ----- | ----- |
+| biome | `ofBiome`, `ofAlternate` |
+| distance | `ofRange`, `ofMin`, `ofMax` |
+| ratio | `ofRange`, `ofMin`, `ofMax` |
+| value | `ofRange`, `ofMin`, `ofMax` |
+
+```java
+// A matcher to place a sub-biome near the noise center of a biome.
+SubBiomeMatcher.of(Criterion.ofMax(
+        CriterionTargets.CENTER,
+        CriterionTypes.RATIO,
+        0.2f)))
+
+// A matcher for lining up a modded midlands biome with its associated modded highlands biome.
+SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofAlternate(
+        SubBiomeMatcher.CriterionTargets.ALTERNATE,
+        highlands,
+        BiomeKeys.END_HIGHLANDS,
+        false)));
+
+// A matcher for using the peaks and valleys noise to add clearings to a forest.
+SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofMin(
+        SubBiomeMatcher.CriterionTargets.PEAKS_VALLEYS,
+        SubBiomeMatcher.CriterionTypes.DISTANCE,
+        0.05d));
+```
+
+### as data
+
