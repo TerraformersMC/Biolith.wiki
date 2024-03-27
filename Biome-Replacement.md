@@ -2,6 +2,13 @@
 
 Replacements require the relevant **dimension key**, the **biome key** of the target biome to replace, the **biome key** of the biome to replace it with, and optionally the **proportion** of replacement (between 0.0 and 1.0; defaults to 1.0).
 
+A proportion of 1.0 results in complete replacement of the target biome.  When multiple replacements target the same biome, the following logic determines the final proportions:
+
+1 The replaced (target) biome's requested proportion is set to: `1.0 - [largest requested replacement proportion]`
+2 All proportions (including the replaced biome's) are scaled: `[requested proportion] / [sum of all requested proportions]`
+
+Thus if modded biomes X and Y target BiomeKeys.FOREST with proportions 0.8 and 0.5 respectively, the effective division of the Forest biome will be:  0.5333 of biome X, 0.3333 of biome Y, and 0.1333 of Forest.
+
 ### in code
 
 * Methods:  `replaceOverworld`, `replaceNether`, `replaceEnd`
