@@ -17,4 +17,4 @@ SurfaceGeneration.addOverworldSurfaceRules(
 
 ## Examples
 
-There are some good examples of surface rules (and biome perimeters system, which gives an estimated distance to the edge of the biome, to smooth out elevation changes) [in Terrestria](https://github.com/TerraformersMC/Terrestria/tree/1.20.5/worldgen/src/main/java/com/terraformersmc/terrestria/surfacebuilders).
+There are some good examples of surface builders (and using the biome perimeters system, which gives an estimated distance to the edge of the biome, to smooth out elevation changes) [in Terrestria](https://github.com/TerraformersMC/Terrestria/tree/1.20.5/worldgen/src/main/java/com/terraformersmc/terrestria/surfacebuilders).
