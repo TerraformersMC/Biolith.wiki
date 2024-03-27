@@ -50,3 +50,16 @@ SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofMin(
 
 ### as data
 
+The datapack interface to sub-biome matchers is less restrictive about type combinations.  Take care to follow the tables above, or there can be unexpected results.
+
+```json
+"matcher": {
+  "criteria": [
+    {
+      "target": "center",
+      "type": "ratio",
+      "max": 0.2
+    }
+  ]
+}
+```
