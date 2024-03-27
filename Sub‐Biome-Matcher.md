@@ -52,6 +52,7 @@ SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofMin(
 
 The datapack interface to sub-biome matchers is less restrictive about type combinations.  Take care to follow the tables above, or there can be unexpected results.
 
+* A matcher to place a sub-biome near the noise center of a biome.
 ```json
 "matcher": {
   "criteria": [
@@ -59,6 +60,33 @@ The datapack interface to sub-biome matchers is less restrictive about type comb
       "target": "center",
       "type": "ratio",
       "max": 0.2
+    }
+  ]
+}
+```
+
+* A matcher for lining up a modded midlands biome with its associated modded highlands biome.
+```json
+"matcher": {
+  "criteria": [
+    {
+      "target": "alternate",
+      "type": "biome",
+      "biome": "mymod:my_highlands",
+      "secondary": "minecraft:end_highlands"
+    }
+  ]
+}
+```
+
+* A matcher for using the peaks and valleys noise to add clearings to a forest.
+```json
+"matcher": {
+  "criteria": [
+    {
+      "target": "peaks_valleys",
+      "type": "distance",
+      "min": 0.05
     }
   ]
 }
