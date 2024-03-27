@@ -9,6 +9,8 @@ A proportion of 1.0 results in complete replacement of the target biome.  When m
 
 Thus if modded biomes X and Y target BiomeKeys.FOREST with proportions 0.8 and 0.5 respectively, the effective division of the Forest biome will be:  0.5333 of biome X, 0.3333 of biome Y, and 0.1333 of Forest.
 
+The order of replacements (and thus the adjacency of biomes) is randomly (based on the seed) determined on the first start of the game, and persisted in the game's saved state.  If new biomes are added later, they are appended to the list.
+
 ### in code
 
 * Methods:  `replaceOverworld`, `replaceNether`, `replaceEnd`
