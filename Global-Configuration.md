@@ -1,4 +1,3 @@
-# Global Configuration
 ## File
 
 The global configuration is stored in the minecraft config directory as `biolith/general.json`.
