@@ -4,7 +4,7 @@ Adding a biome by noise requires the **dimension key** to add it to, the **biome
 
 ### in code
 
-Methods:  `addOverworld`, `addNether`, `addEnd`
+* Methods:  `addOverworld`, `addNether`, `addEnd`
 
 ```java
 BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
@@ -20,7 +20,7 @@ BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
 
 ### as data
 
-Multiple additions can be specified in the `additions` list.
+* Multiple additions can be specified in the `additions` list.
 
 ```json
 {
