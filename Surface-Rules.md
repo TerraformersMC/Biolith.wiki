@@ -11,18 +11,28 @@ Material rules specified in JSON datapacks **must** parse correctly using Mojang
 ### in code
 
 ```java
-MaterialRule birchForest = condition(MaterialRules.biome(BiomeKeys.BIRCH_FOREST), block(Blocks.CALCITE));
+MaterialRule birchForest = condition(MaterialRules.biome(BiomeKeys.BIRCH_FOREST),
+        block(Blocks.CALCITE));
+
 MaterialRule crimsonForest = condition(MaterialRules.biome(BiomeKeys.CRIMSON_FOREST), sequence(
         condition(STONE_DEPTH_FLOOR,
                 MaterialRules.sequence(
-                        MaterialRules.condition(MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17), block(Blocks.NETHER_WART_BLOCK)),
+                        MaterialRules.condition(
+                                MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
+                                block(Blocks.NETHER_WART_BLOCK)),
                         block(Blocks.CRIMSON_NYLIUM))),
         block(Blocks.NETHERRACK)));
+
 MaterialRule warpedForest = condition(MaterialRules.biome(BiomeKeys.WARPED_FOREST), sequence(
         condition(STONE_DEPTH_FLOOR,
                 MaterialRules.sequence(
-                        MaterialRules.condition(MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17), block(Blocks.WARPED_WART_BLOCK)),
+                        MaterialRules.condition(
+                                MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
+                                block(Blocks.WARPED_WART_BLOCK)),
                         block(Blocks.WARPED_NYLIUM))),
         block(Blocks.NETHERRACK)));
-SurfaceGeneration.addOverworldSurfaceRules(Identifier.of("minecraft", "rules/overworld"), condition(surface(), sequence(birchForest, crimsonForest, warpedForest)));
+
+SurfaceGeneration.addOverworldSurfaceRules(
+        Identifier.of("minecraft", "rules/overworld"),
+        condition(surface(), sequence(birchForest, crimsonForest, warpedForest)));
 ```
