@@ -4,7 +4,7 @@ Adding a sub-biome requires the relevant **dimension key**, the **biome key** of
 
 ## in code
 
-* Methods: `addSubOverworld`, `addSubNether`, `addSubEnd`
+* Methods:  `addSubOverworld`, `addSubNether`, `addSubEnd`
 * See also: [sub-biome matcher](./Sub‐Biome-Matcher)
 
 ```java
