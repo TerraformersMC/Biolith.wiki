@@ -48,7 +48,7 @@ To remove a multi-noise biome, specify the **dimension key** to remove it from a
 
 ### in code
 
-Methods:  `removeOverworld`, `removeNether`, `removeEnd`
+* Methods:  `removeOverworld`, `removeNether`, `removeEnd`
 
 ```java
 BiomePlacement.removeOverworld(BiomeKeys.CHERRY_GROVE);
@@ -56,7 +56,7 @@ BiomePlacement.removeOverworld(BiomeKeys.CHERRY_GROVE);
 
 ### as data
 
-Multiple removals can be specified in the `removals` list.
+* Multiple removals can be specified in the `removals` list.
 
 ```json
 {
