@@ -2,9 +2,9 @@
 
 Adding a biome by noise requires the **dimension key** to add it to, the **biome key** of the biome to add, and a **noise hypercube** describing where the biome will be added.  Multiple additions can be specified in the `additions` list.
 
-### code example
-
 Methods:  addOverworld, addNether, addEnd
+
+### code example
 
 ```java
 BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
