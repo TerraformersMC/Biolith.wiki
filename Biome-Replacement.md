@@ -21,7 +21,8 @@ Multiple replacements can be specified in the `replacements` list.
     {
       "dimension": "minecraft:overworld",
       "target": "minecraft:plains",
-      "biome": "minecraft:warped_forest"
+      "biome": "minecraft:warped_forest",
+      "proportion": 0.5
     },
     {
       "dimension": "minecraft:the_nether",
