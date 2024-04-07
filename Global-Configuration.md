@@ -9,7 +9,7 @@ The global configuration is stored in the minecraft config directory as `biolith
 * nether_replacement_scale (integer in [1, 16]) - Adjusts the size of Nether biome replacements.
 * end_replacement_scale (integer in [1, 16]) - Adjusts the size of End biome replacements.
 
-Scale options do not change the relative proportion of the biomes; they change the size of replaced and replacement biomes equally.
+Scale options do not change the proportion of the biomes; they change the size of replaced and replacement biomes equally.
 
 ## Default Configuration
 
