@@ -8,6 +8,8 @@ The primary distinction between criteria is the criterion type.  Depending on th
 
 | **type** | **target** | **description** |
 | ----- | ----- | ----- |
+| all_of | criteria | Evaluates whether all of the provided criteria return true. |
+| any_of | criteria | Evaluates whether any of the provided criteria return true. |
 | biome | alternate | Evaluates whether replacement noise of specified target biome would select specified replacement biome. |
 | biome | neighbor | Checks whether the specified biome is the closest by noise (after the selected biome). |
 | biome | original | Checks whether the specified biome was the original biome before replacement. |
@@ -22,6 +24,8 @@ The primary distinction between criteria is the criterion type.  Depending on th
 
 | **type** | **factories** |
 | ----- | ----- |
+| all_of | `ofCriteria` |
+| any_of | `ofCriteria` |
 | biome | `ofBiome`, `ofAlternate` |
 | distance | `ofRange`, `ofMin`, `ofMax` |
 | ratio | `ofRange`, `ofMin`, `ofMax` |
@@ -37,7 +41,7 @@ SubBiomeMatcher.of(Criterion.ofMax(
 // A matcher for lining up a modded midlands biome with its associated modded highlands biome.
 SubBiomeMatcher.of(SubBiomeMatcher.Criterion.ofAlternate(
         SubBiomeMatcher.CriterionTargets.ALTERNATE,
-        highlands,
+        ModBiomeKeys.MOD_HIGHLANDS,
         BiomeKeys.END_HIGHLANDS,
         false));
 
