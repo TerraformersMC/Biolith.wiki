@@ -22,7 +22,7 @@
 * [Global Configuration](./Global-Configuration)
 
 * [Biome Placement](./Biome-Placement)
-  * [Add or remove multi-noise biomes](./Multi%E2%80%90Noise-Placement)
+  * [Add or remove multi-noise biomes](./Multi‐Noise-Placement)
   * [Replace multi-noise biomes]()
   * [Add sub-biomes to multi-noise or replacement biomes]()
 
