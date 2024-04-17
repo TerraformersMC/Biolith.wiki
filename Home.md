@@ -26,9 +26,9 @@
   * [Replace multi-noise biomes](./Biome-Replacement)
   * [Add sub-biomes to multi-noise or replacement biomes](./Sub‐Biome-Placement)
 
-* [Surface Generation]()
-  * [Add surface rules]()
-  * [Add surface builders]()
+* [Surface Generation](./Surface-Generation)
+  * [Add surface rules](./Surface-Rules)
+  * [Add surface builders](./Surface-Builders)
 
 ## Examples
 
