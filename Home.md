@@ -23,7 +23,7 @@
 
 * [Biome Placement](./Biome-Placement)
   * [Add or remove multi-noise biomes](./Multi‐Noise-Placement)
-  * [Replace multi-noise biomes]()
+  * [Replace multi-noise biomes](./Biome-Replacement)
   * [Add sub-biomes to multi-noise or replacement biomes]()
 
 * [Surface Generation]()
