@@ -57,6 +57,8 @@ CriterionBuilder.deviationMin(
 
 ### as data
 
+All criteria must specify the full type identifier.  Biome criteria may provide either the biome key or a biome tag key in the `biome` arg.  The equivalent of min and max factories is just to omit one of the two args.
+
 * A criterion to place a sub-biome near the noise center of a biome.
 ```json
 "criterion": {
