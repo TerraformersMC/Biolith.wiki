@@ -1,3 +1,5 @@
+:information_source: This documentation is for Biolith v2.  For Biolith v3, [go here](./Sub‐Biome-Placement).
+
 ## Add Sub-Biomes
 
 Adding a sub-biome requires the relevant **dimension key**, the **biome key** of the target biome to replace, the **biome key** of the biome to replace it with, and a [sub-biome matcher](./Sub‐Biome-Matcher) indicating the conditions for replacement of the target biome.  Sub-biomes can target [replacement biomes](./Biome-Replacement) as well as vanilla/data biomes.
