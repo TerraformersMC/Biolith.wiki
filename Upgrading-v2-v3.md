@@ -17,7 +17,7 @@ Examples of changes:
 * The `matcher` field has been replaced with `criterion`.
 * The `criterion` field can be a single criterion object or an array which will be wrapped with an `all_of` criterion.
 * All criterion `type` fields must have their ids prepended with `biolith:` (e.g. `value` -> `biolith:value`)
-* The `inverted` field in criteria has been removed.  Invert criteria wrapping them in a `biolith:not` criterion.
+* The `inverted` field in criteria has been removed.  Invert criteria by wrapping them in a `biolith:not` criterion.
 * The `distance` criterion type has been renamed to `biolith:deviation`.
 
 OLD: :point_down:
