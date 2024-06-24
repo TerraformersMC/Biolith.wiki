@@ -24,15 +24,19 @@ All numerical criteria can be specified with only their lower or upper boundary;
 
 ### in code
 
-* Criterion factories by type:
+* CriterionBuilder criterion factories by type:
 
 | **type** | **factories** | **target specifiers** |
 | ----- | ----- | ----- |
-| container | `allOf`, `anyOf`, `not` | |
-| biome | `alternate`, `original`, `neighbor` | |
-| deviation | `deviation`, `deviationMin`, `deviationMax` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
-| ratio | `ratio`, `ratioMin`, `ratioMax` | RatioTargets:<br />CENTER<br />EDGE |
-| value | `value`, `valueMin`, `valueMax` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
+| `biolith:all_of` | `allOf(Criterion... criteria)`<br />`allOf(List<Criterion> criteria)` | |
+| `biolith:any_of` | `anyOf(Criterion... criteria)`<br />`anyOf(List<Criterion> criteria)` | |
+| `biolith:not` | `not(Criterion criterion)` | |
+| `biolith:alternate` | `alternate(RegistryKey<Biome> biome, RegistryKey<Biome> alternate)`<br />`alternate(TagKey<Biome> tag, RegistryKey<Biome> alternate)` | |
+| `biolith:original` | `original(RegistryKey<Biome> biome)`<br />`original(TagKey<Biome> tag)` | |
+| `biolith:neighbor` | `neighbor(RegistryKey<Biome> biome)`<br />`neighbor(TagKey<Biome> tag)` | |
+| `biolith:deviation` | `deviation(BiomeParameterTargets parameter, float min, float max)`<br />`deviationMin(BiomeParameterTargets parameter, float min)`<br />`deviationMax(BiomeParameterTargets parameter, float max)` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
+| `biolith:ratio` | `ratio(RatioTargets target, float min, float max)`, `ratioMin(RatioTargets target, float min)`<br />`ratioMax(RatioTargets target, float max)` | RatioTargets:<br />CENTER<br />EDGE |
+| `biolith:value` | `value(BiomeParameterTargets parameter, float min, float max)`<br />`valueMin(BiomeParameterTargets parameter, float min)`<br />`valueMax(BiomeParameterTargets parameter, float max)` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
 
 ```java
 // A criterion to place a sub-biome near the noise center of a biome.
