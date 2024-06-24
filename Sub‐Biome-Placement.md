@@ -1,4 +1,5 @@
 :information_source: This documentation is for Biolith version 3.  For Biolith version 2, [go here](./Sub‐Biome-Placement-v2).
+:information_source: For information on upgrading from Biolith 2 to Biolith 3, [go here](./Upgrading-v2-v3).
 
 ## Add Sub-Biomes
 
