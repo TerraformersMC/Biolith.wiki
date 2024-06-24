@@ -11,7 +11,7 @@ The JSON file's top level contains lists of the four types of biome placement; s
 
 * Multi-noise biomes can be [replaced](./Biome-Replacement) at a specified proportion of their vanilla range.
 
-* [Sub-biomes](./Sub‐Biome-Placement) can replace multi-noise or replacement biomes based on a variety of matchers.
+* [Sub-biomes](./Sub‐Biome-Placement) [(v2)](./Sub‐Biome-Placement-v2) can replace multi-noise or replacement biomes based on a variety of matchers.
 
 ## Example
 
