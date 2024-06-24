@@ -20,7 +20,7 @@ Examples of changes:
 * The `inverted` field in criteria has been removed.  Invert criteria wrapping them in a `biolith:not` criterion.
 * The `distance` criterion type has been renamed to `biolith:deviation`.
 
-:-1: old:
+:-1: old: :point_down:
 ```json
 {
   "sub_biomes": [
@@ -43,7 +43,7 @@ Examples of changes:
 }
 ```
 
-:+1: new:
+:+1: new: :point_down:
 ```json
 {
   "sub_biomes": [
