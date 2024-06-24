@@ -1,5 +1,7 @@
 ## Using Criteria
 
+:information_source: This documentation is for Biolith version 3.  For Biolith version 2, [go here](./Sub‐Biome-Matcher).
+
 The purpose of criteria is to specify the conditions under which a biome should be replaced by a sub-biome.  There are several different kinds of criteria, and several different targets for the criteria to match against.  Some criteria are containers for other criteria.  All criteria except the `not` criterion return true when they match.
 
 ### Container Criteria
