@@ -7,7 +7,7 @@ Biolith v3 includes a number of breaking changes in the code and data APIs for s
 Any references to the `SubBiomeMatcher` class itself should be changed to `CriterionBuilder`.  The names of the factory methods have all changed.  Any references to the class in method references should be changed to `Criterion`.
 
 Examples of changes:
-* `SubBiomeMatcher.BEACHSIDE` -> `CriterionBuilder.BEACHSIDE``
+* `SubBiomeMatcher.BEACHSIDE` -> `CriterionBuilder.BEACHSIDE`
 * `SubBiomeMatcher.of(Criterion...)` -> `CriterionBuilder.allOf(Criterion...)`
 * `BiomePlacement.addSubOverworld(RegistryKey, RegistryKey, SubBiomeMatcher)` -> `BiomePlacement.addSubOverworld(RegistryKey, RegistryKey, Criterion)`
 * The `inverted` field in Criterion has been removed.  Invert criteria using `CriterionBuilder.not`.
