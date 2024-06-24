@@ -1,5 +1,7 @@
 ## Using Sub-Biome Matchers
 
+:information_source: This documentation is for Biolith version 2.  For Biolith version 3, [go here](./Criterion).
+
 The purpose of sub-biome matchers is to specify the conditions under which a biome should be replaced by a sub-biome.  There are several different kinds of criteria, and several different targets for the criteria to match against.  A sub-biome matcher accepts a list of criteria to check, and if there are more than one criterion in the list, all must match in order for the matcher to match.
 
 The primary distinction between criteria is the criterion type.  Depending on the type, different targets can be selected.
