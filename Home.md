@@ -15,7 +15,7 @@
   * From v2.0.0-alpha.1, biome placement and surface rules can be added via datapacks.
   * Fully compatible with TerraBlender and Fabric Biome API biomes.
   * Somewhat compatible with BClib (biome placement will be modified by BClib).
-  * Can place biomes in Modern Beta worlds since 1.2.0-beta.1.
+  * Can place biomes in Modern(er) Beta worlds since 1.2.0-beta.1.
 
 ## Configuration
 
