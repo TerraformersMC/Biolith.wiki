@@ -1,4 +1,4 @@
-Biolith v3.1 includes a change to the structure of the data APIs.  The JSON files `biome_placement.json` and `surface_generation.json` have moved into directories `biome_placement` and `surface_generation`, each of which may contain any number of JSON files describing the biome placements or surface generation.  This change is intended to allow modpack authors to break up these sometimes quite large files into smaller, more easily managed pieces.
+Biolith v3.1 includes a change to the structure of the data APIs.  The JSON files `biome_placement.json` and `surface_generation.json` have moved into new same-level directories `biome_placement` and `surface_generation`, each of which may contain any number of JSON files describing the biome placements or surface generation.  This change is intended to allow modpack authors to break up these sometimes quite large files into smaller, more easily managed pieces.
 
 ### in code
 
