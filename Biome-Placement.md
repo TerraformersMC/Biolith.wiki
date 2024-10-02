@@ -1,6 +1,6 @@
 ## API options
 
-Biome placement can be configured in code by calling the static methods of `com.terraformersmc.biolith.api.biome.BiomePlacement` during the mod initialization phase.  It can also be configured via datapack JSON in `data/{name}/biolith/biome_placement.json`.
+Biome placement can be configured in code by calling the static methods of `com.terraformersmc.biolith.api.biome.BiomePlacement` during the mod initialization phase.  It can also be configured via datapack JSON in (:warning: v3.1+) `data/{name}/biolith/biome_placement/*.json` (see [here](https://github.com/TerraformersMC/Biolith/wiki/Upgrading-v3.0-to-v3.1) for the pre-3.1 version).
 
 The JSON file's top level contains lists of the four types of biome placement; see [Example](#example) below for a complete example.
 
