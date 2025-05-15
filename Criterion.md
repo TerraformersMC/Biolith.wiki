@@ -83,7 +83,7 @@ All criteria must specify the full type identifier.  Biome criteria may provide 
 ```json
 "criterion": {
   "type": "biolith:deviation",
-  "target": "peaks_valleys",
+  "parameter": "peaks_valleys",
   "min": 0.05
 }
 ```
