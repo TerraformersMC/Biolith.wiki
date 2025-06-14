@@ -18,7 +18,7 @@ The primary distinction between criteria is the criterion type.  Depending on th
 | distance | continentalness<br />depth<br />erosion<br />humidity<br />peaks_valleys<br />temperature<br />weirdness | Checks whether distance from parameter point center to selected noise is within provided min and max parameters.  Varies immensely from biome to biome. |
 | ratio | center | Checks how close the center of the biome's noise is, expressed in quasi-noise distance from the center. |
 | ratio | edge | Checks how close the edge of the biome is, with the center of the biome's noise at 0.0 and the edge at roughly 1.0. |
-| value | continentalness<br />depth<br />depth_ocean<br />erosion<br />humidity<br />peaks_valleys<br />temperature<br />weirdness | Checks whether selected noise value is within provided min and max parameters.  Most noise values are roughly from -2.0 to 2.0. |
+| value | continentalness<br />depth<br />erosion<br />humidity<br />peaks_valleys<br />temperature<br />weirdness | Checks whether selected noise value is within provided min and max parameters.  Most noise values are roughly from -2.0 to 2.0. |
 
 ### in code
 
