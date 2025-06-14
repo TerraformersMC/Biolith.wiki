@@ -38,7 +38,7 @@ All numerical criteria can be specified with only their lower or upper boundary;
 | `biolith:neighbor` | `neighbor(RegistryKey<Biome> biome)`<br />`neighbor(TagKey<Biome> tag)` | |
 | `biolith:deviation` | `deviation(BiomeParameterTargets parameter, float min, float max)`<br />`deviationMin(BiomeParameterTargets parameter, float min)`<br />`deviationMax(BiomeParameterTargets parameter, float max)` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
 | `biolith:ratio` | `ratio(RatioTargets target, float min, float max)`, `ratioMin(RatioTargets target, float min)`<br />`ratioMax(RatioTargets target, float max)` | RatioTargets:<br />CENTER<br />EDGE |
-| `biolith:value` | `value(BiomeParameterTargets parameter, float min, float max)`<br />`valueMin(BiomeParameterTargets parameter, float min)`<br />`valueMax(BiomeParameterTargets parameter, float max)` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
+| `biolith:value` | `value(BiomeParameterTargets parameter, float min, float max)`<br />`valueMin(BiomeParameterTargets parameter, float min)`<br />`valueMax(BiomeParameterTargets parameter, float max)` | BiomeParameterTargets:<br />CONTINENTALNESS<br />DEPTH<br />DEPTH_OCEAN<br />EROSION<br />HUMIDITY<br />PEAKS_VALLEYS<br />TEMPERATURE<br />WEIRDNESS |
 
 ```java
 // A criterion to place a sub-biome near the noise center of a biome.
