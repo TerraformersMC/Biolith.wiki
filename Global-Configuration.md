@@ -2,6 +2,8 @@
 
 The global configuration is stored in the minecraft config directory as `biolith/general.json`.
 
+:warning: Due to a bug, on Forge and Neoforge for 1.21 through 1.21.8, configuration may be stored in the `defaultconfigs` directory instead.
+
 ## Options
 
 * enable_commands (boolean) - Whether to enable `/biolith` game commands.
