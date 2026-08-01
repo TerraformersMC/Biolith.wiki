@@ -17,7 +17,7 @@ public void onInitialize() {
 
 }
 
-public static RuleSource createRules() {
+public static SurfaceRules.RuleSource createRules() {
     return ifTrue(SurfaceRules.isBiome(MyBiomes.DESERT_SHRUBLAND),
             ifTrue(noiseCondition(Noises.BADLANDS_SURFACE, 0.01D), sandAndSandstone));
 }
@@ -33,7 +33,7 @@ public void onInitialize() {
 
 }
 
-public static RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
+public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
     return ifTrue(SurfaceRules.isBiome(biomeGetter, MyBiomes.DESERT_SHRUBLAND),
             ifTrue(noiseCondition2d(Noises.BADLANDS_SURFACE, 0.01D), sandAndSandstone));
 }
