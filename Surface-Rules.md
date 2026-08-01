@@ -1,6 +1,6 @@
 ## Adding Surface Rules
 
-Each material rule to be added requires the **dimension key** of the target dimension, an **identifier** to specify the rules owner, and one or more **surface rules**.
+Each surface rule to be added requires the **dimension key** of the target dimension, an **identifier** to specify the rules owner, and one or more **surface rules**.
 
 The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is present, the material rules may not be applied.  Overriding the surface rules of vanilla biomes is also not allowed by TerraBlender.
 
