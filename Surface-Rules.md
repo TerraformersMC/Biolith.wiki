@@ -2,7 +2,7 @@
 
 Each surface rule to be added requires the **dimension key** of the target dimension, an **identifier** to specify the rules owner, and one or more **surface rules**.
 
-The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is present, the material rules may not be applied.  Overriding the surface rules of vanilla biomes is also not allowed by TerraBlender.
+The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is present, the surface rules may not be applied.  Overriding the surface rules of vanilla biomes is also not allowed by TerraBlender.
 
 If more than one surface rule with the same owner identifier is supplied, rules with identical owner id will be sequenced together by Biolith prior to injection.
 
@@ -20,23 +20,23 @@ public void onInitialize() {
 }
 
 public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
-        MaterialRule birchForest = condition(MaterialRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
+        SurfaceRules.RuleSource birchForest = condition(SurfaceRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
                 block(Blocks.CALCITE));
 
-        MaterialRule crimsonForest = condition(MaterialRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
+        SurfaceRules.RuleSource crimsonForest = condition(SurfaceRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
                 condition(STONE_DEPTH_FLOOR,
-                        MaterialRules.sequence(
-                                MaterialRules.condition(
-                                        MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
+                        SurfaceRules.sequence(
+                                SurfaceRules.condition(
+                                        SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
                                         block(Blocks.NETHER_WART_BLOCK)),
                                 block(Blocks.CRIMSON_NYLIUM))),
                 block(Blocks.NETHERRACK)));
 
-        MaterialRule warpedForest = condition(MaterialRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
+        SurfaceRules.RuleSource warpedForest = condition(SurfaceRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
                 condition(STONE_DEPTH_FLOOR,
-                        MaterialRules.sequence(
-                                MaterialRules.condition(
-                                        MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
+                        SurfaceRules.RuleSource.sequence(
+                                SurfaceRules.condition(
+                                        SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
                                         block(Blocks.WARPED_WART_BLOCK)),
                                 block(Blocks.WARPED_NYLIUM))),
                 block(Blocks.NETHERRACK)));
