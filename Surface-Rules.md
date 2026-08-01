@@ -1,10 +1,10 @@
-## Adding Surface Material Rules
+## Adding Surface Rules
 
-Each material rule to be added requires the **dimension key** of the target dimension, an **identifier** to specify the rules owner, and one or more **material rules**.
+Each material rule to be added requires the **dimension key** of the target dimension, an **identifier** to specify the rules owner, and one or more **surface rules**.
 
-The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is present, the material rules may not be applied.  Overriding the material rules of vanilla biomes is also not allowed by TerraBlender.
+The namespace of the rules owner **must** match the namespace of the biome(s) to which the rule will apply in order to be compatible with TerraBlender.  Otherwise, when TerraBlender is present, the material rules may not be applied.  Overriding the surface rules of vanilla biomes is also not allowed by TerraBlender.
 
-If more than one material rule with the same owner identifier is supplied, rules with identical owner id will be sequenced together by Biolith prior to injection.
+If more than one surface rule with the same owner identifier is supplied, rules with identical owner id will be sequenced together by Biolith prior to injection.
 
 ### in code
 
@@ -20,10 +20,10 @@ public void onInitialize() {
 }
 
 public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
-        MaterialRule birchForest = condition(MaterialRules.biome(biomeGetter, BiomeKeys.BIRCH_FOREST),
+        MaterialRule birchForest = condition(MaterialRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
                 block(Blocks.CALCITE));
 
-        MaterialRule crimsonForest = condition(MaterialRules.biome(biomeGetter, BiomeKeys.CRIMSON_FOREST), sequence(
+        MaterialRule crimsonForest = condition(MaterialRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
                 condition(STONE_DEPTH_FLOOR,
                         MaterialRules.sequence(
                                 MaterialRules.condition(
@@ -32,7 +32,7 @@ public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGe
                                 block(Blocks.CRIMSON_NYLIUM))),
                 block(Blocks.NETHERRACK)));
 
-        MaterialRule warpedForest = condition(MaterialRules.biome(biomeGetter, BiomeKeys.WARPED_FOREST), sequence(
+        MaterialRule warpedForest = condition(MaterialRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
                 condition(STONE_DEPTH_FLOOR,
                         MaterialRules.sequence(
                                 MaterialRules.condition(
@@ -49,7 +49,7 @@ public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGe
 
 * Multiple surface rules can be specified in the `surface_rules` list.
 
-Material rules specified in JSON datapacks **must** parse correctly using Mojang's material rule CODEC, or they may be silently discarded.  For more information about writing material rules in JSON, see these sites:
+Surface rules specified in JSON datapacks **must** parse correctly using Mojang's surface rule CODEC, or they may be silently discarded.  For more information about writing surface rules in JSON, see these sites:
 
 * [The Minecraft Wiki](https://minecraft.wiki/w/Surface_rule)
 * [TheForsakenFurby's Surface Rule Guide](https://github.com/TheForsakenFurby/Surface-Rules-Guide-Minecraft-JE-1.18/blob/main/Guide.md)
