@@ -13,19 +13,19 @@ Adding a sub-biome requires the relevant **dimension key**, the **biome key** of
 ```java
 // Adding Old Growth Pine Taiga as a sub-biome in the noise-based center of the Desert biome.
 BiomePlacement.addSubOverworld(
-        BiomeKeys.DESERT,
-        BiomeKeys.OLD_GROWTH_PINE_TAIGA,
+        Biomes.DESERT,
+        Biomes.OLD_GROWTH_PINE_TAIGA,
         CriterionBuilder.ratioMax(
                 RatioTargets.CENTER,
                 0.2f));
 
 // Adding our End midlands biome adjacent to its matching highlands biome.
 BiomePlacement.addSubEnd(
-        BiomeKeys.END_MIDLANDS,
+        Biomes.END_MIDLANDS,
         midlands,
         CriterionBuilder.alternate(
                 highlands,
-                BiomeKeys.END_HIGHLANDS));
+                Biomes.END_HIGHLANDS));
 
 // Adding a forest clearing sub-biome to a forest, based on PV noise.
 BiomePlacement.addSubOverworld(
