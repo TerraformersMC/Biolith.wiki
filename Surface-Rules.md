@@ -12,30 +12,37 @@ If more than one material rule with the same owner identifier is supplied, rules
 * ( :warning: v3.7+; see [here](https://github.com/TerraformersMC/Biolith/wiki/Upgrading-v3.6-to-v3.7) for the pre-3.7 version )
 
 ```java
-MaterialRule birchForest = condition(MaterialRules.biome(BiomeKeys.BIRCH_FOREST),
-        block(Blocks.CALCITE));
+@Override
+public void onInitialize() {
+        SurfaceGeneration.addOverworldSurfaceRules(
+                Identifier.of("minecraft", "rules/overworld"),
+                MyMod::bootstrapRules);
+}
 
-MaterialRule crimsonForest = condition(MaterialRules.biome(BiomeKeys.CRIMSON_FOREST), sequence(
-        condition(STONE_DEPTH_FLOOR,
-                MaterialRules.sequence(
-                        MaterialRules.condition(
-                                MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
-                                block(Blocks.NETHER_WART_BLOCK)),
-                        block(Blocks.CRIMSON_NYLIUM))),
-        block(Blocks.NETHERRACK)));
+public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
+        MaterialRule birchForest = condition(MaterialRules.biome(biomeGetter, BiomeKeys.BIRCH_FOREST),
+                block(Blocks.CALCITE));
 
-MaterialRule warpedForest = condition(MaterialRules.biome(BiomeKeys.WARPED_FOREST), sequence(
-        condition(STONE_DEPTH_FLOOR,
-                MaterialRules.sequence(
-                        MaterialRules.condition(
-                                MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
-                                block(Blocks.WARPED_WART_BLOCK)),
-                        block(Blocks.WARPED_NYLIUM))),
-        block(Blocks.NETHERRACK)));
+        MaterialRule crimsonForest = condition(MaterialRules.biome(biomeGetter, BiomeKeys.CRIMSON_FOREST), sequence(
+                condition(STONE_DEPTH_FLOOR,
+                        MaterialRules.sequence(
+                                MaterialRules.condition(
+                                        MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
+                                        block(Blocks.NETHER_WART_BLOCK)),
+                                block(Blocks.CRIMSON_NYLIUM))),
+                block(Blocks.NETHERRACK)));
 
-SurfaceGeneration.addOverworldSurfaceRules(
-        Identifier.of("minecraft", "rules/overworld"),
-        condition(surface(), sequence(birchForest, crimsonForest, warpedForest)));
+        MaterialRule warpedForest = condition(MaterialRules.biome(biomeGetter, BiomeKeys.WARPED_FOREST), sequence(
+                condition(STONE_DEPTH_FLOOR,
+                        MaterialRules.sequence(
+                                MaterialRules.condition(
+                                        MaterialRules.noiseThreshold(NoiseParametersKeys.NETHER_WART, 1.17),
+                                        block(Blocks.WARPED_WART_BLOCK)),
+                                block(Blocks.WARPED_NYLIUM))),
+                block(Blocks.NETHERRACK)));
+
+        return condition(surface(), sequence(birchForest, crimsonForest, warpedForest)));
+}
 ```
 
 ### as data
