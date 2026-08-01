@@ -7,7 +7,7 @@ A proportion of 1.0 results in complete replacement of the target biome.  When m
 1) The replaced (target) biome's requested proportion is set to: `1.0 - [largest requested replacement proportion]`
 2) All proportions (including target biome's) are scaled: `[requested proportion] / [sum of all requested proportions]`
 
-Thus if modded biomes X and Y target BiomeKeys.FOREST with proportions 0.8 and 0.5 respectively, the effective division of the Forest biome will be:  0.5333 of biome X, 0.3333 of biome Y, and 0.1333 of Forest.
+Thus if modded biomes X and Y target Biomes.FOREST with proportions 0.8 and 0.5 respectively, the effective division of the Forest biome will be:  0.5333 of biome X, 0.3333 of biome Y, and 0.1333 of Forest.
 
 The order of replacements (and thus the adjacency of biomes) is randomly (based on the seed) determined on the first start of the game, and persisted in the game's saved state.  If new biomes are added later, they are appended to the list.
 
@@ -16,9 +16,9 @@ The order of replacements (and thus the adjacency of biomes) is randomly (based 
 * Methods:  `replaceOverworld`, `replaceNether`, `replaceEnd`
 
 ```java
-BiomePlacement.replaceOverworld(BiomeKeys.PLAINS, BiomeKeys.WARPED_FOREST, 0.5d);
-BiomePlacement.replaceNether(BiomeKeys.WARPED_FOREST, BiomeKeys.END_HIGHLANDS);
-BiomePlacement.replaceEnd(BiomeKeys.END_HIGHLANDS, BiomeKeys.PLAINS);
+BiomePlacement.replaceOverworld(Biomes.PLAINS, Biomes.WARPED_FOREST, 0.5d);
+BiomePlacement.replaceNether(Biomes.WARPED_FOREST, Biomes.END_HIGHLANDS);
+BiomePlacement.replaceEnd(Biomes.END_HIGHLANDS, Biomes.PLAINS);
 ```
 
 ### as data
