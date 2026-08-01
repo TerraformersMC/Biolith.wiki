@@ -48,8 +48,8 @@ CriterionBuilder.ratioMax(
 
 // A criterion for lining up a modded midlands biome with its associated modded highlands biome.
 CriterionBuilder.alternate(
-        ModBiomeKeys.MOD_HIGHLANDS,
-        BiomeKeys.END_HIGHLANDS);
+        ModBiomes.MOD_HIGHLANDS,
+        Biomes.END_HIGHLANDS);
 
 // A criterion for using the peaks and valleys noise to add clearings to a forest.
 CriterionBuilder.deviationMin(
