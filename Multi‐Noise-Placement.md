@@ -10,13 +10,13 @@ Adding a biome by noise requires the **dimension key** to add it to, the **biome
 
 ```java
 BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
-        new MultiNoiseUtil.NoiseHypercube(
-                MultiNoiseUtil.ParameterRange.of(-1.0f, -0.15f),
-                MultiNoiseUtil.ParameterRange.of(-1.0f, -0.35f),
-                MultiNoiseUtil.ParameterRange.of(0.3f, 1.0f),
-                MultiNoiseUtil.ParameterRange.of(-0.375f, 0.05f),
-                MultiNoiseUtil.ParameterRange.of(0.0f),
-                MultiNoiseUtil.ParameterRange.of(0.0f, 1.0f),
+        new Climate.ParameterPoint(
+                Climate.Parameter.span(-1.0f, -0.15f),
+                Climate.Parameter.span(-1.0f, -0.35f),
+                Climate.Parameter.span(0.3f, 1.0f),
+                Climate.Parameter.span(-0.375f, 0.05f),
+                Climate.Parameter.point(0.0f),
+                Climate.Parameter.span(0.0f, 1.0f),
                 0L));
 ```
 
