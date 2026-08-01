@@ -9,6 +9,7 @@ If more than one material rule with the same owner identifier is supplied, rules
 ### in code
 
 * Methods: `addOverworldSurfaceRules`, `addNetherSurfaceRules`, `addEndSurfaceRules`
+* ( :warning: v3.7+; see [here](https://github.com/TerraformersMC/Biolith/wiki/Upgrading-v3.6-to-v3.7) for the pre-3.7 version )
 
 ```java
 MaterialRule birchForest = condition(MaterialRules.biome(BiomeKeys.BIRCH_FOREST),
