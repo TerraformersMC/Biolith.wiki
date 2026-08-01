@@ -12,7 +12,7 @@ Extend `com.terraformersmc.biolith.api.surface.BiolithSurfaceBuilder` and overri
 // Any needed configuration for the builder can be supplied via the constructor.
 SurfaceGeneration.addOverworldSurfaceRules(
         Identifier.of(MyMod.MOD_ID, "surface_builders"),
-        new MySurfaceBuilder(Blocks.SAND.getDefaultState()).setBiomeKey(MyBiomeKeys.MY_BIOME))
+        new MySurfaceBuilder(Blocks.SAND.getDefaultState()).setBiomeKey(MyBiomes.MY_BIOME))
 ```
 
 ## Examples
