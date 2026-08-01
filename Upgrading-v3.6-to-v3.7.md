@@ -33,7 +33,7 @@ public void onInitialize() {
 }
 
 public static RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
-    return ifTrue(SurfaceRules.isBiome(biomeGetter, TraverseBiomes.DESERT_SHRUBLAND),
+    return ifTrue(SurfaceRules.isBiome(biomeGetter, MyBiomes.DESERT_SHRUBLAND),
             ifTrue(noiseCondition2d(Noises.BADLANDS_SURFACE, 0.01D), sandAndSandstone));
 }
 ```
