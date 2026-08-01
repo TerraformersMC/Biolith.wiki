@@ -25,6 +25,7 @@ public static RuleSource createRules() {
 
 might become this 3.7 implementation:
 ```java
+@Override
 public void onInitialize() {
     SurfaceGeneration.addOverworldSurfaceRules(
 	Identifier.fromNamespaceAndPath(MyMod.MOD_ID, "surface_rules"),
