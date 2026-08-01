@@ -1,6 +1,6 @@
 ## API Options
 
-Surface generation can be configured in code by calling the static methods of `com.terraformersmc.biolith.api.surface.SurfaceGeneration` during the mod initialization phase. Surface material rules can also be configured via datapack JSON in `data/{name}/biolith/surface_generation/*.json` ( :warning: v3.1+; see [here](https://github.com/TerraformersMC/Biolith/wiki/Upgrading-v3.0-to-v3.1) for the pre-3.1 version ).
+Surface generation can be configured in code by calling the static methods of `com.terraformersmc.biolith.api.surface.SurfaceGeneration` during the mod initialization phase. Surface rules can also be configured via datapack JSON in `data/{name}/biolith/surface_generation/*.json` ( :warning: v3.1+; see [here](https://github.com/TerraformersMC/Biolith/wiki/Upgrading-v3.0-to-v3.1) for the pre-3.1 version ).
 
 The JSON file's top level contains a list of surface rules; see [Example](#example) below for a complete example.
 
