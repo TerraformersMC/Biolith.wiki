@@ -9,7 +9,7 @@ Adding a biome by noise requires the **dimension key** to add it to, the **biome
 * Methods:  `addOverworld`, `addNether`, `addEnd`
 
 ```java
-BiomePlacement.addOverworld(BiomeKeys.CRIMSON_FOREST,
+BiomePlacement.addOverworld(Biomes.CRIMSON_FOREST,
         new Climate.ParameterPoint(
                 Climate.Parameter.span(-1.0f, -0.15f),
                 Climate.Parameter.span(-1.0f, -0.35f),
@@ -55,7 +55,7 @@ To remove a multi-noise biome, specify the **dimension key** to remove it from a
 * Methods:  `removeOverworld`, `removeNether`, `removeEnd`
 
 ```java
-BiomePlacement.removeOverworld(BiomeKeys.CHERRY_GROVE);
+BiomePlacement.removeOverworld(Biomes.CHERRY_GROVE);
 ```
 
 ### as data
