@@ -72,9 +72,7 @@ Surface rules specified in JSON datapacks **must** parse correctly using Mojang'
           },
           "then_run": {
             "type": "minecraft:block",
-            "result_state": {
-              "Name": "minecraft:calcite"
-            }
+            "result_state": "minecraft:calcite"
           }
         }
       ]
@@ -95,112 +93,104 @@ Surface rules specified in JSON datapacks **must** parse correctly using Mojang'
                 "type": "minecraft:condition",
                 "if_true": {
                   "type": "minecraft:biome",
-                  "biome_is": [
-                    "minecraft:crimson_forest"
-                  ]
+                  "biome_is": "minecraft:warped_forest"
                 },
                 "then_run": {
-                  "type": "minecraft:sequence",
-                  "sequence": [
-                    {
-                      "type": "minecraft:condition",
-                      "if_true": {
-                        "type": "minecraft:stone_depth",
-                        "surface_type": "floor",
-                        "add_surface_depth": false,
-                        "secondary_depth_range": 0,
-                        "offset": 0
-                      },
-                      "then_run": {
-                        "type": "minecraft:sequence",
-                        "sequence": [
-                          {
-                            "type": "minecraft:condition",
-                            "if_true": {
-                              "type": "minecraft:noise_threshold",
-                              "noise": "minecraft:nether_wart",
-                              "min_threshold": 1.17,
-                              "max_threshold": 1E308
-                            },
-                            "then_run": {
-                              "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:nether_wart_block"
-                              }
-                            }
-                          },
-                          {
-                            "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:crimson_nylium"
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "type": "minecraft:block",
-                      "result_state": {
-                        "Name": "minecraft:netherrack"
-                      }
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "invert": {
+                      "type": "minecraft:noise_threshold",
+                      "max_threshold": 1.7976931348623157e+308,
+                      "min_threshold": 0.54,
+                      "noise": "minecraft:netherrack"
                     }
-                  ]
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:y_above",
+                      "add_stone_depth": false,
+                      "anchor": {
+                        "absolute": 31
+                      },
+                      "surface_depth_multiplier": 0
+                    },
+                    "then_run": {
+                      "type": "minecraft:sequence",
+                      "sequence": [
+                        {
+                          "type": "minecraft:condition",
+                          "if_true": {
+                            "type": "minecraft:noise_threshold",
+                            "max_threshold": 1.7976931348623157e+308,
+                            "min_threshold": 1.17,
+                            "noise": "minecraft:nether_wart"
+                          },
+                          "then_run": {
+                            "type": "minecraft:block",
+                            "result_state": "minecraft:warped_wart_block"
+                          }
+                        },
+                        {
+                          "type": "minecraft:block",
+                          "result_state": "minecraft:warped_nylium"
+                        }
+                      ]
+                    }
+                  }
                 }
               },
               {
                 "type": "minecraft:condition",
                 "if_true": {
                   "type": "minecraft:biome",
-                  "biome_is": [
-                    "minecraft:warped_forest"
-                  ]
+                  "biome_is": "minecraft:crimson_forest"
                 },
                 "then_run": {
-                  "type": "minecraft:sequence",
-                  "sequence": [
-                    {
-                      "type": "minecraft:condition",
-                      "if_true": {
-                        "type": "minecraft:stone_depth",
-                        "surface_type": "floor",
-                        "add_surface_depth": false,
-                        "secondary_depth_range": 0,
-                        "offset": 0
-                      },
-                      "then_run": {
-                        "type": "minecraft:sequence",
-                        "sequence": [
-                          {
-                            "type": "minecraft:condition",
-                            "if_true": {
-                              "type": "minecraft:noise_threshold",
-                              "noise": "minecraft:nether_wart",
-                              "min_threshold": 1.17,
-                              "max_threshold": 1E308
-                            },
-                            "then_run": {
-                              "type": "minecraft:block",
-                              "result_state": {
-                                "Name": "minecraft:warped_wart_block"
-                              }
-                            }
-                          },
-                          {
-                            "type": "minecraft:block",
-                            "result_state": {
-                              "Name": "minecraft:warped_nylium"
-                            }
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "type": "minecraft:block",
-                      "result_state": {
-                        "Name": "minecraft:netherrack"
-                      }
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:not",
+                    "invert": {
+                      "type": "minecraft:noise_threshold",
+                      "max_threshold": 1.7976931348623157e+308,
+                      "min_threshold": 0.54,
+                      "noise": "minecraft:netherrack"
                     }
-                  ]
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:y_above",
+                      "add_stone_depth": false,
+                      "anchor": {
+                        "absolute": 31
+                      },
+                      "surface_depth_multiplier": 0
+                    },
+                    "then_run": {
+                      "type": "minecraft:sequence",
+                      "sequence": [
+                        {
+                          "type": "minecraft:condition",
+                          "if_true": {
+                            "type": "minecraft:noise_threshold",
+                            "max_threshold": 1.7976931348623157e+308,
+                            "min_threshold": 1.17,
+                            "noise": "minecraft:nether_wart"
+                          },
+                          "then_run": {
+                            "type": "minecraft:block",
+                            "result_state": "minecraft:nether_wart_block"
+                          }
+                        },
+                        {
+                          "type": "minecraft:block",
+                          "result_state": "minecraft:crimson_nylium"
+                        }
+                      ]
+                    }
+                  }
                 }
               }
             ]
