@@ -51,6 +51,7 @@ public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGe
 
 Surface rules specified in JSON datapacks **must** parse correctly using Mojang's surface rule CODEC, or they may be silently discarded.  For more information about writing surface rules in JSON, see these sites:
 
+* [Misode's Material Rule Generator](https://misode.github.io/worldgen/material-rule)
 * [The Minecraft Wiki](https://minecraft.wiki/w/Surface_rule)
 * [TheForsakenFurby's Surface Rule Guide](https://github.com/TheForsakenFurby/Surface-Rules-Guide-Minecraft-JE-1.18/blob/main/Guide.md)
 
