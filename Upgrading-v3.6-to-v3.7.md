@@ -2,7 +2,7 @@ In Biolith 3.7, the code API has been modified in order to delay instantiation o
 
 ### in code
 
-The simplest way to update to Biolith 3.1 is to:
+The simplest way to update to Biolith 3.7 is to:
 
 - Modify your SurfaceRule provider to accept and use (as needed) the provided `HolderGetter<Biome>`.
 - Modify your calls to `SurfaceGeneration.add(Overworld|Nether|End)SurfaceRules()` to provide the function.
@@ -52,7 +52,7 @@ public void onInitialize() {
 
 ### as data
 
-There are no changes to the data API.
+There are no changes to the data API.  (However, be aware there were changes in Mojang's SurfaceRule serialization.)
 
 ### See Also
 
