@@ -9,7 +9,7 @@ If more than one surface rule with the same owner identifier is supplied, rules 
 ### in code
 
 * Methods: `addOverworldSurfaceRules`, `addNetherSurfaceRules`, `addEndSurfaceRules`
-* ( :warning: v3.7+; see [here](https://github.com/TerraformersMC/Biolith/wiki/Upgrading-v3.6-to-v3.7) for the pre-3.7 version )
+* ( :warning: v3.8+; see [here](./Upgrading-v3.7-to-v3.8) for the pre-3.8 versions )
 
 ```java
 @Override
