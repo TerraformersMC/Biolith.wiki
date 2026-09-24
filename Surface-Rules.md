@@ -23,7 +23,7 @@ public static MaterialRule bootstrapRules(RegistryAccess registryAccess) {
     HolderGetter<Biome> biomeGetter = registryAccess.lookupOrThrow(Registries.BIOME);
     HolderGetter<MaterialCondition> conditionGetter = registryAccess.lookupOrThrow(Registries.MATERIAL_CONDITION);
 
-    MaterialCondition onFloor = MaterialRules.getCondition(conditions, VanillaMaterialConditions.ON_FLOOR);
+    MaterialCondition onFloor = MaterialRules.getCondition(conditionGetter, VanillaMaterialConditions.ON_FLOOR);
 
     SurfaceRules.RuleSource birchForest = condition(SurfaceRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
             block(Blocks.CALCITE));
