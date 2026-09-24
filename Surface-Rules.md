@@ -25,23 +25,23 @@ public static MaterialRule bootstrapRules(RegistryAccess registryAccess) {
 
     MaterialCondition onFloor = MaterialRules.getCondition(conditionGetter, VanillaMaterialConditions.ON_FLOOR);
 
-    SurfaceRules.RuleSource birchForest = condition(SurfaceRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
+    MaterialRule birchForest = condition(SurfaceRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
             block(Blocks.CALCITE));
 
-    SurfaceRules.RuleSource crimsonForest = condition(SurfaceRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
+    MaterialRule crimsonForest = condition(SurfaceRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
             condition(onFloor,
                     SurfaceRules.sequence(
                             SurfaceRules.condition(
-                                    SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
+                                    SurfaceRules.noiseCondition2d(NoiseParametersKeys.NETHER_WART, 1.17),
                                     block(Blocks.NETHER_WART_BLOCK)),
                             block(Blocks.CRIMSON_NYLIUM))),
             block(Blocks.NETHERRACK)));
 
-    SurfaceRules.RuleSource warpedForest = condition(SurfaceRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
+    MaterialRule warpedForest = condition(SurfaceRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
             condition(onFloor,
-                    SurfaceRules.RuleSource.sequence(
+                    SurfaceRules.sequence(
                             SurfaceRules.condition(
-                                    SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
+                                    SurfaceRules.noiseCondition2d(NoiseParametersKeys.NETHER_WART, 1.17),
                                     block(Blocks.WARPED_WART_BLOCK)),
                             block(Blocks.WARPED_NYLIUM))),
             block(Blocks.NETHERRACK)));
