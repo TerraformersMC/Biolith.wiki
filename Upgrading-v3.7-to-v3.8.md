@@ -4,8 +4,9 @@ In Biolith 3.8, the API has adapted to Mojang's renames of the material (ne surf
 
 ### in code
 
-* The `SurfaceRuleBootstrapper` API class has been renamed to `MaterialRuleBootstrapper`
+* The `SurfaceRuleBootstrapper` API class has been renamed to `MaterialRuleBootstrapper`.
 * The `MaterialRuleBootstrapper` API now provides a `RegistryAccess` instance instead of `HolderGetter<Biome>`.
+* Note the vanilla changes, such as `SurfaceRule.RuleSource` becoming `MaterialRule`.
 
 This implementation for Biolith 3.7:
 
@@ -15,7 +16,7 @@ import static net.minecraft.world.level.levelgen.material.MaterialRules.*;
 // ...
 
 public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
-    return ifTrue(SurfaceRules.isBiome(biomeGetter, MyBiomes.DESERT_SHRUBLAND),
+    return ifTrue(isBiome(biomeGetter, MyBiomes.DESERT_SHRUBLAND),
             ifTrue(noiseCondition2d(Noises.BADLANDS_SURFACE, 0.01D),
                     sequence(ifTrue(UNDER_FLOOR, block(Blocks.SAND)), block(Blocks.SANDSTONE))));
 }
@@ -28,13 +29,13 @@ import static net.minecraft.world.level.levelgen.material.MaterialRules.*;
 
 // ...
 
-public static SurfaceRules.RuleSource bootstrapRules(RegistryAccess registryAccess) {
+public static MaterialRule bootstrapRules(RegistryAccess registryAccess) {
     HolderGetter<Biome> biomes = registryAccess.lookupOrThrow(Registries.BIOME);
     HolderGetter<MaterialCondition> conditions = registryAccess.lookupOrThrow(Registries.MATERIAL_CONDITION);
 
     MaterialCondition underFloor = MaterialRules.getCondition(conditions, VanillaMaterialConditions.UNDER_FLOOR);
 
-    return ifTrue(SurfaceRules.isBiome(biomes, MyBiomes.DESERT_SHRUBLAND),
+    return ifTrue(isBiome(biomes, MyBiomes.DESERT_SHRUBLAND),
             ifTrue(noiseCondition2d(Noises.BADLANDS_SURFACE, 0.01D),
                     sequence(ifTrue(underFloor, block(Blocks.SAND)), block(Blocks.SANDSTONE))));
 }
