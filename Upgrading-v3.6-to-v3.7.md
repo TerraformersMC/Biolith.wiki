@@ -9,6 +9,10 @@ The simplest way to update to Biolith 3.7 is to:
 
 For example, this 3.6 implementation:
 ```java
+import static net.minecraft.world.level.levelgen.SurfaceRules.*;
+
+// ...
+
 @Override
 public void onInitialize() {
     SurfaceGeneration.addOverworldSurfaceRules(
@@ -18,13 +22,18 @@ public void onInitialize() {
 }
 
 public static SurfaceRules.RuleSource createRules() {
-    return ifTrue(SurfaceRules.isBiome(MyBiomes.DESERT_SHRUBLAND),
-            ifTrue(noiseCondition(Noises.BADLANDS_SURFACE, 0.01D), sandAndSandstone));
+    return ifTrue(isBiome(MyBiomes.DESERT_SHRUBLAND),
+            ifTrue(noiseCondition(Noises.BADLANDS_SURFACE, 0.01D),
+                    sequence(ifTrue(UNDER_FLOOR, block(Blocks.SAND)), block(Blocks.SANDSTONE))));
 }
 ```
 
 might become this 3.7 implementation:
 ```java
+import static net.minecraft.world.level.levelgen.SurfaceRules.*;
+
+// ...
+
 @Override
 public void onInitialize() {
     SurfaceGeneration.addOverworldSurfaceRules(
@@ -34,8 +43,9 @@ public void onInitialize() {
 }
 
 public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
-    return ifTrue(SurfaceRules.isBiome(biomeGetter, MyBiomes.DESERT_SHRUBLAND),
-            ifTrue(noiseCondition2d(Noises.BADLANDS_SURFACE, 0.01D), sandAndSandstone));
+    return ifTrue(isBiome(biomeGetter, MyBiomes.DESERT_SHRUBLAND),
+            ifTrue(noiseCondition2d(Noises.BADLANDS_SURFACE, 0.01D),
+                    sequence(ifTrue(UNDER_FLOOR, block(Blocks.SAND)), block(Blocks.SANDSTONE))));
 }
 ```
 
