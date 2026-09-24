@@ -11,7 +11,7 @@ In Biolith 3.8, the API has adapted to Mojang's renames of the material (ne surf
 This implementation for Biolith 3.7:
 
 ```java
-import static net.minecraft.world.level.levelgen.material.MaterialRules.*;
+import static net.minecraft.world.level.levelgen.SurfaceRules.*;
 
 // ...
 
