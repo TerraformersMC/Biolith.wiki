@@ -14,34 +14,39 @@ If more than one surface rule with the same owner identifier is supplied, rules 
 ```java
 @Override
 public void onInitialize() {
-        SurfaceGeneration.addOverworldSurfaceRules(
-                Identifier.of("minecraft", "rules/overworld"),
-                MyMod::bootstrapRules);
+    SurfaceGeneration.addOverworldSurfaceRules(
+        Identifier.of("minecraft", "rules/overworld"),
+        MyMod::bootstrapRules);
 }
 
-public static SurfaceRules.RuleSource bootstrapRules(HolderGetter<Biome> biomeGetter) {
-        SurfaceRules.RuleSource birchForest = condition(SurfaceRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
-                block(Blocks.CALCITE));
+public static MaterialRule bootstrapRules(RegistryAccess registryAccess) {
+    HolderGetter<Biome> biomeGetter = registryAccess.lookupOrThrow(Registries.BIOME);
+    HolderGetter<MaterialCondition> conditionGetter = registryAccess.lookupOrThrow(Registries.MATERIAL_CONDITION);
 
-        SurfaceRules.RuleSource crimsonForest = condition(SurfaceRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
-                condition(STONE_DEPTH_FLOOR,
-                        SurfaceRules.sequence(
-                                SurfaceRules.condition(
-                                        SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
-                                        block(Blocks.NETHER_WART_BLOCK)),
-                                block(Blocks.CRIMSON_NYLIUM))),
-                block(Blocks.NETHERRACK)));
+    MaterialCondition onFloor = MaterialRules.getCondition(conditions, VanillaMaterialConditions.ON_FLOOR);
 
-        SurfaceRules.RuleSource warpedForest = condition(SurfaceRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
-                condition(STONE_DEPTH_FLOOR,
-                        SurfaceRules.RuleSource.sequence(
-                                SurfaceRules.condition(
-                                        SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
-                                        block(Blocks.WARPED_WART_BLOCK)),
-                                block(Blocks.WARPED_NYLIUM))),
-                block(Blocks.NETHERRACK)));
+    SurfaceRules.RuleSource birchForest = condition(SurfaceRules.biome(biomeGetter, Biomes.BIRCH_FOREST),
+            block(Blocks.CALCITE));
 
-        return condition(surface(), sequence(birchForest, crimsonForest, warpedForest)));
+    SurfaceRules.RuleSource crimsonForest = condition(SurfaceRules.biome(biomeGetter, Biomes.CRIMSON_FOREST), sequence(
+            condition(onFloor,
+                    SurfaceRules.sequence(
+                            SurfaceRules.condition(
+                                    SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
+                                    block(Blocks.NETHER_WART_BLOCK)),
+                            block(Blocks.CRIMSON_NYLIUM))),
+            block(Blocks.NETHERRACK)));
+
+    SurfaceRules.RuleSource warpedForest = condition(SurfaceRules.biome(biomeGetter, Biomes.WARPED_FOREST), sequence(
+            condition(onFloor,
+                    SurfaceRules.RuleSource.sequence(
+                            SurfaceRules.condition(
+                                    SurfaceRules.noiseCondition(NoiseParametersKeys.NETHER_WART, 1.17),
+                                    block(Blocks.WARPED_WART_BLOCK)),
+                            block(Blocks.WARPED_NYLIUM))),
+            block(Blocks.NETHERRACK)));
+
+    return condition(surface(), sequence(birchForest, crimsonForest, warpedForest)));
 }
 ```
 
