@@ -1,6 +1,6 @@
 In Biolith 3.8, the API has adapted to Mojang's renames of the material (ne surface) rule and related classes and methods.  Additionally, it is now necessary to have access to the material condition registry when finalizing material rules, so Biolith has switched from providing access to the biome registry to providing full registry access.
 
-First of all, these changes build on the changes introduced in Biolth 3.7, so if you are upgrading from Biolith 3.6 or earlier, see the [Upgrading v3.6 to v3.7](./Upgrading-v3.6-to-v3.7) page as well.
+:warning: First of all, these changes build on the changes introduced in Biolth 3.7, so if you are upgrading from Biolith 3.6 or earlier, see the [Upgrading v3.6 to v3.7](./Upgrading-v3.6-to-v3.7) page as well.
 
 ### in code
 
